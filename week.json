@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:45:34.425Z",
+  "generatedAt": "2026-11-28T23:45:41.804Z",
   "plan": [
     {
       "key": "mon",
@@ -36,7 +36,7 @@
       "label": "Thursday",
       "cook": "liam",
       "meal": {
-        "name": "Tuscan chicken with mash",
+        "name": "Thai Green Curry Galore",
         "chef": "liam"
       },
       "date": "2026-11-11T13:00:00.000Z"

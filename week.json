@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:45:50.150Z",
+  "generatedAt": "2026-11-28T23:45:51.628Z",
   "plan": [
     {
       "key": "mon",
@@ -36,7 +36,7 @@
       "label": "Thursday",
       "cook": "liam",
       "meal": {
-        "name": "Tuscan chicken with mash",
+        "name": "Beef Burger Bonanza",
         "chef": "liam"
       },
       "date": "2026-11-11T13:00:00.000Z"
